@@ -1,0 +1,11 @@
+# All files
+* @confizhou666
+
+# All Python files
+*.py @confizhou666
+
+# All JavaScript files
+*.js @confizhou666
+
+# All CSS files
+*.css @confizhou666
